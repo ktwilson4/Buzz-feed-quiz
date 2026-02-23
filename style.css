@@ -1,0 +1,21 @@
+body {
+  
+  background: orange;
+}
+
+.container { 
+  max-width: 500px;
+  font-family: "Arial", sans-serif;
+  margin: auto;
+  padding: 20px;
+  background: red;
+  border-radius: 8px;
+}
+
+.naruto-img { 
+  width: 100%
+height: auto;}
+
+p {font-size: 1vw;}
+
+h1 {font-size: 2vw;}
